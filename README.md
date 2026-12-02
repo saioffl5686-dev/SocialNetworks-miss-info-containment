@@ -4,7 +4,7 @@ If a platform can only block a few accounts, which ones should it pick so a rumo
 
 I planned the implementation structure and implemented according to it and ran the experiment and wrote code. used LLM help to code special limited codes and functions.
  
-## What it does 
+## What it does  
 
 The notebook loads a network, measures how important each user is, starts a simulated rumour, and then tests five ways of choosing which 40 accounts to block: random, degree, PageRank, betweenness and community bridges. It picks whichever cuts the spread the most and writes a short explanation of the decision.
 
