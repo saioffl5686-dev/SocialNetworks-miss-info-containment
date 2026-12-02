@@ -3,7 +3,7 @@
 If a platform can only block a few accounts, which ones should it pick so a rumour spreads as little as possible? This project tries to answer that on real friendship and email networks, using social network analysis and a small multi-agent pipeline in Python.
 
 I built the implementation, ran the experiments and wrote up the analysis. i planned the implementation structure and implemented according to it and wrote code. used LLM help to code special limited codes and functions.
-
+ 
 ## What it does 
 
 The notebook loads a network, measures how important each user is, starts a simulated rumour, and then tests five ways of choosing which 40 accounts to block: random, degree, PageRank, betweenness and community bridges. It picks whichever cuts the spread the most and writes a short explanation of the decision.
