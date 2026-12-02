@@ -23,7 +23,7 @@ The work is split into small agents that share one memory object:
 
 Later sections add a speed and budget sweep, a second dataset, repeated trials with confidence intervals, and a planner that chooses its own follow-up experiments.
 
-## Data
+## Data 
 
 - **ego-Facebook**: 4,039 users, 88,234 friendships (SNAP)
 - **email-Eu-core**: 986 users, 16,064 links after cleaning (SNAP)
