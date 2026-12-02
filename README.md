@@ -54,7 +54,7 @@ Other findings:
 
 ```
 pip install -r requirements.txt
-jupyter notebook Agentic_SNA_CAT2_CAT3.ipynb
+jupyter notebook SocialNetworks-miss-info-containment
 ```
 
 Then choose Restart and Run All. The repeated-trials and planner sections take a few minutes. Lower `N_TRIALS` in that section for a quick run.
