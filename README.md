@@ -30,7 +30,7 @@ Later sections add a speed and budget sweep, a second dataset, repeated trials w
 
 The datasets are not included in this repo, see `data/README.txt`. The notebook tries to download them on its own. If neither file is found it falls back to a synthetic graph and prints a warning, so don't report those numbers.
 
-## Results
+## Results 
 
 On ego-Facebook, blocking 40 accounts (about 1% of users) by betweenness cut the simulated spread by 51.5%. Choosing 40 accounts at random cut it by 4.2%.
 
