@@ -28,7 +28,7 @@ Later sections add a speed and budget sweep, a second dataset, repeated trials w
 - **ego-Facebook**: 4,039 users, 88,234 friendships (SNAP)
 - **email-Eu-core**: 986 users, 16,064 links after cleaning (SNAP)
 
-The datasets are not included in this repo, see `data/README.txt`. The notebook tries to download them on its own. If neither file is found it falls back to a synthetic graph and prints a warning, so don't report those numbers.
+The datasets are not included in this repo, see `data/README.txt`. The notebook tries to download them on its own. If neither file is found it falls back to a synthetic graph and prints a warning, so don't report those numbers. (Regarding dataset here we can use any network structured based dataset to setup and simulate the rumour spreading and blocking, with version 2.0 (upcoming) we can use dataset which has labeled rumour dataset we can implement even more versatile back-end support system).
 
 ## Results 
 
