@@ -1,0 +1,6 @@
+outputs_sna/
+.ipynb_checkpoints/
+__pycache__/
+*.gz
+facebook_combined.txt
+email-Eu-core.txt

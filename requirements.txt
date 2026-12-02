@@ -1,0 +1,6 @@
+networkx
+matplotlib
+numpy
+scipy
+# optional, only for the language-model mode:
+# anthropic
