@@ -2,7 +2,7 @@
 
 If a platform can only block a few accounts, which ones should it pick so a rumour spreads as little as possible? This project tries to answer that on real friendship and email networks, using social network analysis and a small multi-agent pipeline in Python.
 
-This was a college group project at Dayananda Sagar University (team of four). I built the implementation, ran the experiments and wrote up the analysis.
+I built the implementation, ran the experiments and wrote up the analysis. i planned the implementation structure and implemented according to it  and wrote code. used LLM help to code special limited codes and functions.
 
 ## What it does
 
